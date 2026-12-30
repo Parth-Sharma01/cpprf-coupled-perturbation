@@ -1,0 +1,15 @@
+{
+  "PB40_n40_score_sd": 0.481,
+  "PB40_n40_score_MDE_80pct_kcal_mol": 0.2185,
+  "PB40_n40_power_for_SB2025_effect": 0.9279,
+  "PB40_n39_score_sd": 0.4854,
+  "PB40_n39_score_MDE_80pct_kcal_mol": 0.2234,
+  "PB40_n39_power_for_SB2025_effect": 0.917,
+  "PB40_n39_p2a_MDE_80pct": 0.1761,
+  "PB40_n39_power_for_SB2025_p2a_effect": 0.1195,
+  "PB40_n39_rmsd_MDE_80pct_A": 1.4649,
+  "PB40_n39_power_for_SB2025_rmsd_effect": 0.0832,
+  "SB2025_n162_observed_dLR_score": -0.2668,
+  "SB2025_n162_observed_dLR_p2a": 0.0481,
+  "SB2025_n162_observed_dLR_rmsd": -0.2789
+}
