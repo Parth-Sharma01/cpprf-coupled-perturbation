@@ -1,0 +1,19 @@
+cohort,endpoint,contrast,n,estimate,se,primary_t_ci95,p_primary,q_bh_fdr,boot_ci95_sens
+SB2025,Mode1_RMSD_A,beta_L (L1 at self),162,0.7015,0.2087,"[0.2894, 1.1137]",0.000968,0.001453,"[0.2988, 1.1016]"
+SB2025,Mode1_RMSD_A,beta_R (cross at L0),162,2.6479,0.3302,"[1.9958, 3.2999]",<0.001,<0.001,"[2.0004, 3.2774]"
+SB2025,Mode1_RMSD_A,dL_at_cross (L1 at cross),162,0.4226,0.1423,"[0.1417, 0.7036]",0.003424,0.004565,"[0.156, 0.697]"
+SB2025,Mode1_RMSD_A,beta_LR (interaction),162,-0.2789,0.2148,"[-0.7031, 0.1453]",0.196025,0.196025,"[-0.6902, 0.1326]"
+SB2025,P(Mode1<=2.0A),beta_L (L1 at self),162,-0.1531,0.0326,"[-0.2174, -0.0888]",5e-06,9e-06,"[-0.2148, -0.0938]"
+SB2025,P(Mode1<=2.0A),beta_R (cross at L0),162,-0.3346,0.0363,"[-0.4062, -0.2629]",<0.001,<0.001,"[-0.4019, -0.2679]"
+SB2025,P(Mode1<=2.0A),dL_at_cross (L1 at cross),162,-0.1049,0.0219,"[-0.1481, -0.0618]",4e-06,7e-06,"[-0.15, -0.0642]"
+SB2025,P(Mode1<=2.0A),beta_LR (interaction),162,0.0481,0.0319,"[-0.0149, 0.1111]",0.133193,0.145302,"[-0.0136, 0.1093]"
+SB2025,Vina_Score_kcal_mol,beta_L (L1 at self),162,0.3316,0.0505,"[0.2319, 0.4313]",<0.001,<0.001,"[0.2404, 0.4328]"
+SB2025,Vina_Score_kcal_mol,beta_R (cross at L0),162,2.0404,0.2209,"[1.6041, 2.4767]",<0.001,<0.001,"[1.6049, 2.4757]"
+SB2025,Vina_Score_kcal_mol,dL_at_cross (L1 at cross),162,0.0648,0.0363,"[-0.007, 0.1365]",0.076528,0.091833,"[-0.0053, 0.1376]"
+SB2025,Vina_Score_kcal_mol,beta_LR (interaction),162,-0.2668,0.0543,"[-0.3741, -0.1595]",2e-06,5e-06,"[-0.371, -0.1656]"
+PB-40 (n=40),Vina_Score_kcal_mol,beta_L,40,0.2871,0.11388,"[+0.05675, +0.51746]",0.015901,UNRESOLVED_NOT_IN_FROZEN_GATE8_4_FAMILY,see Gate 8.4/8.5
+PB-40 (n=40),Vina_Score_kcal_mol,beta_R,40,1.071,0.25721,"[+0.55074, +1.59127]",0.000167,UNRESOLVED_NOT_IN_FROZEN_GATE8_4_FAMILY,see Gate 8.4/8.5
+PB-40 (n=40),Vina_Score_kcal_mol,beta_LR,40,-0.16023,0.07606,"[-0.31407, -0.00640]",0.041621,UNRESOLVED_NOT_IN_FROZEN_GATE8_4_FAMILY,see Gate 8.4/8.5
+PB-40 (n=39),Vina_Score_kcal_mol,beta_LR,39,-0.15346,0.07772,"[-0.31080, +0.00388]",0.055634,0.066756 (frozen core12 n=39 family),see Gate 8.4/8.5
+PB-40 (n=39),Mode1_RMSD_A,beta_LR,39,-1.19884,0.50955,"[-2.2304, -0.1673]",0.02392,0.035880 (frozen core12 n=39 family),see Gate 8.4/8.5
+PB-40 (n=39),P(Mode1<=2.0A),beta_LR,39,0.17179,0.06125,"[+0.0478, +0.2958]",0.00789,0.016240 (frozen core12 n=39 family),see Gate 8.4/8.5

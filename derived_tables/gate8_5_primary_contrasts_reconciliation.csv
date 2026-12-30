@@ -1,0 +1,10 @@
+endpoint,contrast,SB2025_n,SB2025_est,SB2025_boot_ci95,SB2025_t_ci95,SB2025_p_ttest,SB2025_q_bh,PB40_n,PB40_est,PB40_boot_ci95,PB40_p_ttest,PB40_q_bh,sign_agreement,method_note
+Vina_Score_kcal_mol,beta_L,162,0.3316,"[0.2404, 0.4328]","[0.2319, 0.4313]",0.0,0.0,39,0.28966,"[0.08598, 0.53621]",0.0177,0.030343,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+Vina_Score_kcal_mol,beta_R,162,2.0404,"[1.6049, 2.4757]","[1.6041, 2.4767]",0.0,0.0,39,1.068,"[0.61366, 1.63065]",0.00025,0.001,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+Vina_Score_kcal_mol,beta_LR,162,-0.2668,"[-0.371, -0.1656]","[-0.3741, -0.1595]",2e-06,5e-06,39,-0.15346,"[-0.31237, -0.00704]",0.05563,0.066756,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+Mode1_RMSD_A,beta_L,162,0.7015,"[0.2988, 1.1016]","[0.2894, 1.1137]",0.000968,0.001453,39,1.60715,"[0.57942, 2.70905]",0.00646,0.01624,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+Mode1_RMSD_A,beta_R,162,2.6479,"[2.0004, 3.2774]","[1.9958, 3.2999]",0.0,0.0,39,3.36868,"[2.46864, 4.29771]",0.0,0.0,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+Mode1_RMSD_A,beta_LR,162,-0.2789,"[-0.6902, 0.1326]","[-0.7031, 0.1453]",0.196025,0.196025,39,-1.19884,"[-2.1807, -0.22094]",0.02392,0.03588,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+P(Mode1<=2.0A),beta_L,162,-0.1531,"[-0.2148, -0.0938]","[-0.2174, -0.0888]",5e-06,9e-06,39,-0.21026,"[-0.35385, -0.06667]",0.00812,0.01624,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+P(Mode1<=2.0A),beta_R,162,-0.3346,"[-0.4019, -0.2679]","[-0.4062, -0.2629]",0.0,0.0,39,-0.49744,"[-0.62564, -0.37179]",0.0,0.0,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
+P(Mode1<=2.0A),beta_LR,162,0.0481,"[-0.0136, 0.1093]","[-0.0149, 0.1111]",0.133193,0.145302,39,0.17179,"[0.05641, 0.28974]",0.00789,0.01624,True,Paired cell-mean t-test (p) & percentile bootstrap (CI)
