@@ -1,6 +1,6 @@
 # When Docking Scores and Pose Recovery Disagree: A Coupled Perturbation Analysis of Ligand Chemical States and Receptor Conformations
 
-Companion reproducibility repository for the *Journal of Computer-Aided Molecular Design* (*JCAMD*) manuscript by **Parth Sharma** and **Anit Gupta** (School of Bioengineering and Food Technology, Shoolini University, Solan, Himachal Pradesh, India).
+Companion reproducibility repository for the *Journal of Computer-Aided Molecular Design* (*JCAMD*) manuscript by **Parth Sharma** and **Anitya Gupta** (School of Bioengineering and Food Technology, Shoolini University, Solan, Himachal Pradesh, India).
 
 ![Coupled perturbation factorial design and key results](figures/figure_1_design_and_factorial_landscape.png)
 
